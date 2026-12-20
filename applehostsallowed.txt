@@ -1,7 +1,7 @@
 ﻿albert.apple.com
 captive.apple.com
-gs.apple.com
 humb.apple.com
+gs.apple.com
 static.ips.apple.com
 sq-device.apple.com
 tbsc.apple.com
