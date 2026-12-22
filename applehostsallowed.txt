@@ -6,6 +6,6 @@ static.ips.apple.com
 sq-device.apple.com
 tbsc.apple.com
 time-ios.apple.com
-time.apple.com
 time-macos.apple.com
+time.apple.com
 # Git synchronization test - December 20, 2026
